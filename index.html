@@ -1,0 +1,1498 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MONTHAPA (PTY) LTD | Procurement, Supply & Business Support Solutions</title>
+    <meta name="description" content="Monthapa (Pty) Ltd is an established South African company (Est. 2016) providing reliable procurement, general supply, and business support solutions across South Africa and beyond.">
+    <meta name="keywords" content="Monthapa Pty Ltd, South Africa Procurement, Supply Solutions, Business Support, Institutional Supply, Nthabiseng Motaung">
+    <meta name="author" content="MONTHAPA (PTY) LTD">
+    <meta property="og:title" content="MONTHAPA (PTY) LTD — Powering Procurement. Delivering Value.">
+    <meta property="og:description" content="Reliable procurement, supply and business support solutions for organisations across South Africa and beyond.">
+    <meta property="og:type" content="website">
+
+    <!-- Google Fonts: Cinzel, Cormorant Garamond & Plus Jakarta Sans for Ultra-Luxury Corporate Aesthetic -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome for crisp corporate icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        navy: {
+                            950: '#040914',
+                            900: '#071124',
+                            800: '#0D1D3B',
+                            700: '#152A52',
+                        },
+                        gold: {
+                            300: '#E5CE95',
+                            400: '#D4AF37',
+                            500: '#C5A059',
+                            600: '#A6823C',
+                        },
+                        silver: {
+                            100: '#F4F6F9',
+                            200: '#E2E8F0',
+                            400: '#94A3B8',
+                            500: '#64748B',
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                        serif: ['"Cormorant Garamond"', 'serif'],
+                        display: ['"Cinzel"', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Custom Luxury Styling & Keyframe Animations */
+        :root {
+            --gold-primary: #C5A059;
+            --gold-light: #E5CE95;
+            --navy-deep: #040914;
+            --navy-rich: #071124;
+        }
+
+        body {
+            overflow-x: hidden;
+            transition: background-color 0.6s cubic-bezier(0.22, 1, 0.36, 1), color 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #040914;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: linear-gradient(180deg, #C5A059, #8C6D32);
+            border-radius: 4px;
+        }
+
+        /* Cinematic Ken Burns Slideshow Effect */
+        @keyframes kenBurns {
+            0% {
+                transform: scale(1) translate(0, 0);
+            }
+            50% {
+                transform: scale(1.08) translate(-1%, -0.5%);
+            }
+            100% {
+                transform: scale(1.14) translate(0.5%, -1%);
+            }
+        }
+
+        .hero-slide {
+            position: absolute;
+            inset: 0;
+            opacity: 0;
+            transition: opacity 2.2s cubic-bezier(0.4, 0, 0.2, 1);
+            z-index: 0;
+        }
+
+        .hero-slide.active {
+            opacity: 1;
+            z-index: 1;
+        }
+
+        .hero-slide.active .slide-bg {
+            animation: kenBurns 16s ease-out forwards;
+        }
+
+        .slide-bg {
+            width: 100%;
+            height: 100%;
+            background-size: cover;
+            background-position: center;
+            will-change: transform;
+        }
+
+        /* Contact Parallax Slideshow */
+        .contact-slide {
+            position: absolute;
+            inset: 0;
+            opacity: 0;
+            transition: opacity 2.5s ease-in-out;
+        }
+        .contact-slide.active {
+            opacity: 1;
+        }
+
+        /* Floating Subtle Ambient Elements */
+        @keyframes floatSlow {
+            0%, 100% { transform: translateY(0px) rotate(0deg); }
+            50% { transform: translateY(-16px) rotate(1.5deg); }
+        }
+        .animate-float {
+            animation: floatSlow 8s ease-in-out infinite;
+        }
+
+        /* Gold Shimmer Text & Borders */
+        .gold-gradient-text {
+            background: linear-gradient(135deg, #E5CE95 0%, #C5A059 50%, #9E7B36 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .gold-line-animated {
+            position: relative;
+            overflow: hidden;
+        }
+        .gold-line-animated::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.8), transparent);
+            animation: shimmerLine 3.5s infinite;
+        }
+        @keyframes shimmerLine {
+            0% { left: -100%; }
+            50%, 100% { left: 100%; }
+        }
+
+        /* Reveal on Scroll Classes */
+        .reveal {
+            opacity: 0;
+            transform: translateY(32px);
+            transition: opacity 0.9s cubic-bezier(0.22, 1, 0.36, 1), transform 0.9s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+        .reveal.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .reveal-delay-1 { transition-delay: 0.12s; }
+        .reveal-delay-2 { transition-delay: 0.24s; }
+        .reveal-delay-3 { transition-delay: 0.36s; }
+        .reveal-delay-4 { transition-delay: 0.48s; }
+
+        /* Luxury Card Hover Elevation */
+        .luxury-card {
+            transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.5s ease, box-shadow 0.5s ease;
+        }
+        .luxury-card:hover {
+            transform: translateY(-6px);
+            border-color: rgba(197, 160, 89, 0.65);
+            box-shadow: 0 24px 48px -12px rgba(197, 160, 89, 0.14);
+        }
+
+        /* Preloader Curtain */
+        #preloader {
+            transition: opacity 0.9s cubic-bezier(0.77, 0, 0.175, 1), visibility 0.9s;
+        }
+        #preloader.loaded {
+            opacity: 0;
+            visibility: hidden;
+            pointer-events: none;
+        }
+
+        @keyframes loaderBar {
+            0% { width: 0%; }
+            100% { width: 100%; }
+        }
+        .animate-loader-bar {
+            animation: loaderBar 1.5s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+        }
+    </style>
+</head>
+<body class="bg-white text-navy-900 dark:bg-navy-950 dark:text-slate-100 antialiased selection:bg-gold-500 selection:text-white">
+
+    <!-- =====================================================================
+         1. PRESTIGE PRELOADER
+    ====================================================================== -->
+    <div id="preloader" class="fixed inset-0 z-[100] bg-navy-950 flex flex-col items-center justify-center px-6">
+        <div class="text-center max-w-md w-full">
+            <!-- Monogram Emblem -->
+            <div class="w-16 h-16 mx-auto mb-6 border border-gold-500/40 rounded-sm flex items-center justify-center relative">
+                <div class="absolute inset-1 border border-gold-500/20"></div>
+                <span class="font-display text-2xl font-bold gold-gradient-text tracking-widest">M</span>
+            </div>
+            <h2 class="font-display text-xl sm:text-2xl tracking-[0.35em] text-white font-semibold mb-2">
+                MONTHAPA
+            </h2>
+            <p class="text-[11px] tracking-[0.4em] text-gold-400 uppercase mb-8">
+                (PTY) LTD &bull; EST. 2016
+            </p>
+            <!-- Animated Gold Progress Line -->
+            <div class="w-48 h-[1px] bg-white/10 mx-auto overflow-hidden rounded-full">
+                <div class="h-full bg-gradient-to-r from-gold-600 via-gold-300 to-gold-500 animate-loader-bar"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- =====================================================================
+         2. FLOATING CORPORATE NAVIGATION BAR
+    ====================================================================== -->
+    <header id="navbar" class="fixed top-0 left-0 right-0 z-50 transition-all duration-500 py-5 px-6 lg:px-12">
+        <div class="max-w-7xl mx-auto flex items-center justify-between">
+            <!-- Brand Identity -->
+            <a href="#home" class="group flex items-center gap-3.5 focus:outline-none">
+                <div class="w-10 h-10 rounded-sm border border-gold-500/50 bg-navy-950/60 backdrop-blur-md flex items-center justify-center transition-transform duration-500 group-hover:scale-105">
+                    <span class="font-display text-lg font-bold gold-gradient-text">M</span>
+                </div>
+                <div class="flex flex-col">
+                    <span id="nav-brand-title" class="font-display text-base sm:text-lg font-bold tracking-[0.22em] text-white transition-colors duration-300">
+                        MONTHAPA
+                    </span>
+                    <span class="text-[9px] tracking-[0.32em] text-gold-400 font-medium uppercase">
+                        (PTY) LTD
+                    </span>
+                </div>
+            </a>
+
+            <!-- Desktop Navigation Links -->
+            <nav class="hidden lg:flex items-center gap-8">
+                <a href="#home" class="nav-link text-xs uppercase tracking-[0.2em] font-medium text-white/90 hover:text-gold-400 transition-colors">Home</a>
+                <a href="#about" class="nav-link text-xs uppercase tracking-[0.2em] font-medium text-white/90 hover:text-gold-400 transition-colors">About Us</a>
+                <a href="#solutions" class="nav-link text-xs uppercase tracking-[0.2em] font-medium text-white/90 hover:text-gold-400 transition-colors">Services</a>
+                <a href="#contact" class="nav-link text-xs uppercase tracking-[0.2em] font-medium text-white/90 hover:text-gold-400 transition-colors">Contact</a>
+            </nav>
+
+            <!-- Right Action Controls: Day/Night Toggle & Mobile Menu -->
+            <div class="flex items-center gap-3 sm:gap-4">
+                <!-- Day / Night Mode Toggle -->
+                <button id="theme-toggle" aria-label="Toggle Day and Night Mode" class="relative flex items-center gap-2 px-3.5 py-2 rounded-full border border-gold-500/40 bg-navy-950/50 backdrop-blur-md text-xs font-medium tracking-wider text-white hover:border-gold-400 transition-all duration-300 shadow-lg">
+                    <span id="theme-icon-sun" class="hidden text-gold-400"><i class="fa-solid fa-sun"></i></span>
+                    <span id="theme-icon-moon" class="text-gold-300"><i class="fa-solid fa-moon"></i></span>
+                    <span id="theme-label" class="hidden sm:inline text-[10px] uppercase tracking-[0.18em]">Night</span>
+                </button>
+
+                <!-- Desktop Quick CTA -->
+                <a href="#contact" class="hidden md:inline-flex items-center gap-2 px-5 py-2.5 rounded-sm bg-gradient-to-r from-gold-500 to-gold-600 hover:from-gold-400 hover:to-gold-500 text-navy-950 font-semibold text-xs uppercase tracking-[0.18em] transition-all duration-300 shadow-lg shadow-gold-500/20">
+                    <span>Enquire</span>
+                    <i class="fa-solid fa-arrow-right text-[10px]"></i>
+                </a>
+
+                <!-- Mobile Hamburger Button -->
+                <button id="mobile-menu-btn" aria-label="Open Navigation Menu" class="lg:hidden w-10 h-10 rounded-sm border border-gold-500/40 bg-navy-950/60 backdrop-blur-md flex items-center justify-center text-white hover:text-gold-400 transition-colors">
+                    <i class="fa-solid fa-bars text-base"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Fullscreen Navigation Drawer -->
+    <div id="mobile-menu" class="fixed inset-0 z-[60] bg-navy-950/98 backdrop-blur-xl flex flex-col justify-between p-8 transition-all duration-500 opacity-0 pointer-events-none translate-x-full">
+        <div class="flex items-center justify-between border-b border-white/10 pb-6">
+            <div>
+                <span class="font-display text-lg font-bold tracking-[0.25em] text-white block">MONTHAPA</span>
+                <span class="text-[10px] tracking-[0.35em] text-gold-400 uppercase">(PTY) LTD</span>
+            </div>
+            <button id="mobile-menu-close" aria-label="Close Navigation Menu" class="w-10 h-10 rounded-sm border border-gold-500/40 flex items-center justify-center text-white hover:text-gold-400">
+                <i class="fa-solid fa-xmark text-lg"></i>
+            </button>
+        </div>
+
+        <nav class="flex flex-col gap-6 my-auto py-8">
+            <a href="#home" class="mobile-nav-link font-display text-2xl tracking-[0.18em] text-white hover:text-gold-400 transition-colors">Home</a>
+            <a href="#about" class="mobile-nav-link font-display text-2xl tracking-[0.18em] text-white hover:text-gold-400 transition-colors">About Us</a>
+            <a href="#solutions" class="mobile-nav-link font-display text-2xl tracking-[0.18em] text-white hover:text-gold-400 transition-colors">Services</a>
+            <a href="#contact" class="mobile-nav-link font-display text-2xl tracking-[0.18em] text-gold-400">Contact</a>
+        </nav>
+
+        <div class="border-t border-white/10 pt-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4 text-xs text-slate-400">
+            <div>
+                <p class="text-white font-medium">Nthabiseng Motaung</p>
+                <p class="text-gold-400 mt-0.5">083 712 3911</p>
+            </div>
+            <p class="tracking-widest uppercase text-[10px]">Established 2016 &bull; South Africa</p>
+        </div>
+    </div>
+
+    <!-- =====================================================================
+         3. HERO SECTION — FULLSCREEN CINEMATIC ROTATING SLIDESHOW
+    ====================================================================== -->
+    <section id="home" class="relative min-h-screen w-full flex items-center justify-center overflow-hidden bg-navy-950">
+        <!-- Curated High-Resolution Photography Slideshow (4 Premium Corporate & Logistics Scenes) -->
+        <div id="hero-slideshow" class="absolute inset-0 w-full h-full">
+            <!-- Slide 1: Modern Supply Chain & Logistics Infrastructure -->
+            <div class="hero-slide active">
+                <div class="slide-bg" style="background-image: url('https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=2000&q=85');"></div>
+            </div>
+            <!-- Slide 2: Executive Corporate Architecture & Boardroom Environment -->
+            <div class="hero-slide">
+                <div class="slide-bg" style="background-image: url('https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=2000&q=85');"></div>
+            </div>
+            <!-- Slide 3: International Maritime & Container Supply Infrastructure -->
+            <div class="hero-slide">
+                <div class="slide-bg" style="background-image: url('https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?auto=format&fit=crop&w=2000&q=85');"></div>
+            </div>
+            <!-- Slide 4: Strategic Executive Collaboration -->
+            <div class="hero-slide">
+                <div class="slide-bg" style="background-image: url('https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=2000&q=85');"></div>
+            </div>
+        </div>
+
+        <!-- Luxury Gradient Overlays for Depth & Legibility -->
+        <div class="absolute inset-0 bg-gradient-to-b from-navy-950/85 via-navy-950/65 to-navy-950/95 z-[2]"></div>
+        <div class="absolute inset-0 bg-[radial-gradient(circle_at_center,transparent_0%,rgba(4,9,20,0.65)_100%)] z-[2]"></div>
+
+        <!-- Subtle Floating Architectural Grid Accent -->
+        <div class="absolute top-1/4 right-12 w-64 h-64 border border-gold-500/15 rounded-full pointer-events-none z-[2] animate-float hidden lg:block"></div>
+        <div class="absolute bottom-1/4 left-12 w-40 h-40 border border-white/10 rotate-45 pointer-events-none z-[2] animate-float hidden lg:block"></div>
+
+        <!-- Hero Foreground Content -->
+        <div class="relative z-10 max-w-6xl mx-auto px-6 sm:px-10 pt-28 pb-20 text-center">
+            <!-- Prestige Top Badge -->
+            <div class="inline-flex items-center gap-3 px-4 py-1.5 rounded-full border border-gold-500/40 bg-navy-950/60 backdrop-blur-md mb-8 reveal">
+                <span class="w-1.5 h-1.5 rounded-full bg-gold-400 animate-pulse"></span>
+                <span class="text-[11px] sm:text-xs font-semibold tracking-[0.35em] text-gold-300 uppercase">
+                    MONTHAPA (PTY) LTD &bull; EST. 2016
+                </span>
+            </div>
+
+            <!-- Prominent Company Name -->
+            <p class="font-display text-sm sm:text-base md:text-lg tracking-[0.45em] text-silver-200 uppercase mb-4 reveal reveal-delay-1">
+                MONTHAPA (PTY) LTD
+            </p>
+
+            <!-- Main Headline -->
+            <h1 class="font-display text-3xl sm:text-5xl md:text-6xl lg:text-7xl font-bold text-white leading-[1.12] tracking-tight mb-8 reveal reveal-delay-2">
+                POWERING PROCUREMENT.<br>
+                <span class="gold-gradient-text">DELIVERING VALUE.</span><br>
+                BUILDING TRUST.
+            </h1>
+
+            <!-- Animated Gold Divider -->
+            <div class="w-28 h-[2px] bg-gradient-to-r from-transparent via-gold-400 to-transparent mx-auto mb-8 gold-line-animated reveal reveal-delay-2"></div>
+
+            <!-- Supporting Text -->
+            <p class="max-w-2xl mx-auto text-base sm:text-lg md:text-xl text-slate-200/90 font-light leading-relaxed mb-12 reveal reveal-delay-3">
+                Reliable procurement, supply and business support solutions for organisations across South Africa and beyond.
+            </p>
+
+            <!-- Action Buttons -->
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-4 sm:gap-6 reveal reveal-delay-4">
+                <a href="#solutions" class="w-full sm:w-auto px-8 py-4 rounded-sm bg-gradient-to-r from-gold-500 via-gold-400 to-gold-500 hover:brightness-110 text-navy-950 font-bold text-xs sm:text-sm uppercase tracking-[0.22em] transition-all duration-300 shadow-2xl shadow-gold-500/25 flex items-center justify-center gap-3">
+                    <span>EXPLORE OUR SOLUTIONS</span>
+                    <i class="fa-solid fa-arrow-down-long text-xs"></i>
+                </a>
+                <a href="#contact" class="w-full sm:w-auto px-8 py-4 rounded-sm border border-white/35 hover:border-gold-400 bg-white/5 hover:bg-gold-500/10 backdrop-blur-md text-white hover:text-gold-300 font-semibold text-xs sm:text-sm uppercase tracking-[0.22em] transition-all duration-300 flex items-center justify-center gap-3">
+                    <span>CONTACT OUR TEAM</span>
+                    <i class="fa-solid fa-chevron-right text-xs"></i>
+                </a>
+            </div>
+        </div>
+
+        <!-- Cinematic Slide Indicators & Scroll Prompt -->
+        <div class="absolute bottom-8 left-0 right-0 z-10 max-w-7xl mx-auto px-6 lg:px-12 flex items-center justify-between">
+            <div class="flex items-center gap-2.5" id="slide-indicators">
+                <button data-slide="0" aria-label="Slide 1" class="slide-dot w-8 h-1 rounded-full bg-gold-400 transition-all duration-500"></button>
+                <button data-slide="1" aria-label="Slide 2" class="slide-dot w-3 h-1 rounded-full bg-white/30 hover:bg-white/60 transition-all duration-500"></button>
+                <button data-slide="2" aria-label="Slide 3" class="slide-dot w-3 h-1 rounded-full bg-white/30 hover:bg-white/60 transition-all duration-500"></button>
+                <button data-slide="3" aria-label="Slide 4" class="slide-dot w-3 h-1 rounded-full bg-white/30 hover:bg-white/60 transition-all duration-500"></button>
+            </div>
+            <a href="#about" class="hidden sm:flex items-center gap-3 text-[11px] uppercase tracking-[0.28em] text-slate-300 hover:text-gold-400 transition-colors">
+                <span>Scroll to Discover</span>
+                <span class="w-6 h-[1px] bg-gold-400"></span>
+            </a>
+        </div>
+    </section>
+
+    <!-- =====================================================================
+         4. ABOUT US SECTION
+    ====================================================================== -->
+    <section id="about" class="relative py-24 sm:py-32 px-6 lg:px-12 bg-white dark:bg-navy-950 transition-colors duration-500 overflow-hidden">
+        <!-- Subtle Background Watermark -->
+        <div class="pointer-events-none select-none absolute -right-12 top-16 font-display text-[11rem] font-bold text-slate-900/[0.03] dark:text-white/[0.02] leading-none">
+            2016
+        </div>
+
+        <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+            <!-- Left Column: Editorial Corporate Narrative -->
+            <div class="lg:col-span-7 reveal">
+                <div class="flex items-center gap-3 mb-5">
+                    <span class="w-10 h-[1px] bg-gold-500"></span>
+                    <span class="text-xs font-semibold uppercase tracking-[0.3em] text-gold-600 dark:text-gold-400">
+                        About Monthapa (Pty) Ltd
+                    </span>
+                </div>
+
+                <h2 class="font-display text-3xl sm:text-4xl lg:text-5xl font-bold text-navy-900 dark:text-white leading-tight mb-8">
+                    Established in 2016.<br>
+                    <span class="text-gold-600 dark:text-gold-400">Built on Trust.</span> Driven by Excellence.
+                </h2>
+
+                <div class="space-y-6 text-base sm:text-lg text-slate-600 dark:text-slate-300 font-light leading-relaxed">
+                    <p>
+                        Monthapa (Pty) Ltd is a South African company providing procurement, supply and business support solutions to government departments, institutions, businesses and organisations.
+                    </p>
+                    <p>
+                        We deliver reliable services, practical solutions and lasting business relationships through professionalism, flexibility and quality service.
+                    </p>
+                </div>
+
+                <!-- Animated Heritage Milestone Strip -->
+                <div class="mt-10 pt-8 border-t border-slate-200 dark:border-white/10 grid grid-cols-2 sm:grid-cols-3 gap-6">
+                    <div>
+                        <p class="text-[11px] uppercase tracking-[0.25em] text-slate-400 mb-1">Heritage</p>
+                        <p class="font-display text-2xl sm:text-3xl font-bold text-navy-900 dark:text-white">
+                            Est. <span id="stat-year" class="text-gold-600 dark:text-gold-400">2016</span>
+                        </p>
+                    </div>
+                    <div>
+                        <p class="text-[11px] uppercase tracking-[0.25em] text-slate-400 mb-1">Jurisdiction</p>
+                        <p class="font-display text-xl sm:text-2xl font-bold text-navy-900 dark:text-white">
+                            South Africa
+                        </p>
+                    </div>
+                    <div class="col-span-2 sm:col-span-1">
+                        <p class="text-[11px] uppercase tracking-[0.25em] text-slate-400 mb-1">Commitment</p>
+                        <p class="font-display text-xl sm:text-2xl font-bold text-gold-600 dark:text-gold-400">
+                            Enduring Value
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Column: Architectural Visual Composition -->
+            <div class="lg:col-span-5 reveal reveal-delay-2">
+                <div class="relative group">
+                    <!-- Decorative Gold Offset Frame -->
+                    <div class="absolute -inset-3 border border-gold-500/35 rounded-sm translate-x-2 translate-y-2 transition-transform duration-500 group-hover:translate-x-3 group-hover:translate-y-3"></div>
+                    
+                    <div class="relative overflow-hidden rounded-sm shadow-2xl aspect-[4/5] bg-navy-900">
+                        <img src="https://images.unsplash.com/photo-1553877522-43269d4ea984?auto=format&fit=crop&w=1200&q=85" 
+                             alt="Monthapa Corporate Executive Strategy" 
+                             class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105"
+                             onerror="this.src='https://placehold.co/800x1000/071124/C5A059?text=MONTHAPA+(PTY)+LTD'">
+                        <div class="absolute inset-0 bg-gradient-to-t from-navy-950/90 via-navy-950/20 to-transparent"></div>
+                        
+                        <!-- Floating Heritage Plaque -->
+                        <div class="absolute bottom-6 left-6 right-6 p-6 rounded-sm bg-navy-950/85 backdrop-blur-md border border-gold-500/30">
+                            <p class="font-display text-xs tracking-[0.3em] text-gold-400 uppercase mb-1">
+                                Corporate Pedigree
+                            </p>
+                            <p class="text-white text-sm font-light leading-relaxed">
+                                Trusted partner to public institutions, private enterprises, and organisations across South Africa.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================================================================
+         5. OUR VISION SECTION — CINEMATIC STATEMENT
+    ====================================================================== -->
+    <section id="vision" class="relative py-28 sm:py-36 px-6 lg:px-12 bg-navy-900 text-white overflow-hidden">
+        <!-- Subtle Parallax Background Image -->
+        <div class="absolute inset-0 bg-cover bg-center bg-fixed opacity-25" style="background-image: url('https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=2000&q=80');"></div>
+        <div class="absolute inset-0 bg-gradient-to-r from-navy-950/95 via-navy-900/90 to-navy-950/95"></div>
+
+        <!-- Ambient Gold Glow -->
+        <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[500px] h-[500px] bg-gold-500/10 rounded-full blur-[120px] pointer-events-none"></div>
+
+        <div class="relative z-10 max-w-5xl mx-auto text-center reveal">
+            <div class="inline-flex items-center gap-3 mb-6">
+                <span class="w-8 h-[1px] bg-gold-400"></span>
+                <span class="text-xs font-semibold uppercase tracking-[0.35em] text-gold-400">
+                    Our Vision
+                </span>
+                <span class="w-8 h-[1px] bg-gold-400"></span>
+            </div>
+
+            <h2 class="font-display text-3xl sm:text-5xl lg:text-6xl font-bold text-white tracking-wide mb-8">
+                A Bigger Vision. <span class="gold-gradient-text">A Global Future.</span>
+            </h2>
+
+            <div class="w-24 h-[1px] bg-gold-500/50 mx-auto mb-10 gold-line-animated"></div>
+
+            <blockquote class="font-serif italic text-2xl sm:text-3xl lg:text-4xl text-slate-100 leading-relaxed font-normal max-w-4xl mx-auto">
+                &ldquo;To become a leading, trusted and globally recognised provider of procurement, supply and business solutions, delivering excellence, innovation and sustainable value across diverse industries and markets.&rdquo;
+            </blockquote>
+        </div>
+    </section>
+
+    <!-- =====================================================================
+         6. OUR CORE VALUES — FOUR LUXURY ANIMATED CARDS
+    ====================================================================== -->
+    <section id="values" class="py-24 sm:py-32 px-6 lg:px-12 bg-silver-100/70 dark:bg-navy-950 transition-colors duration-500">
+        <div class="max-w-7xl mx-auto">
+            <!-- Section Header -->
+            <div class="text-center max-w-3xl mx-auto mb-16 sm:mb-20 reveal">
+                <span class="text-xs font-semibold uppercase tracking-[0.35em] text-gold-600 dark:text-gold-400 block mb-3">
+                    Guiding Principles
+                </span>
+                <h2 class="font-display text-3xl sm:text-4xl lg:text-5xl font-bold text-navy-900 dark:text-white mb-5">
+                    Our Core Values
+                </h2>
+                <div class="w-20 h-[2px] bg-gold-500 mx-auto gold-line-animated"></div>
+            </div>
+
+            <!-- 4 Core Value Cards -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-8">
+                <!-- Card 1: Professionalism -->
+                <div class="luxury-card reveal reveal-delay-1 group relative p-8 sm:p-9 rounded-sm bg-white dark:bg-navy-900/90 border border-slate-200/80 dark:border-white/10 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-8">
+                            <div class="w-12 h-12 rounded-sm bg-navy-900 dark:bg-navy-800 border border-gold-500/40 flex items-center justify-center text-gold-400 group-hover:bg-gold-500 group-hover:text-navy-950 transition-colors duration-500">
+                                <i class="fa-solid fa-award text-lg"></i>
+                            </div>
+                            <span class="font-display text-xs tracking-[0.25em] text-slate-400 group-hover:text-gold-400 transition-colors">01</span>
+                        </div>
+                        <h3 class="font-display text-lg font-bold tracking-[0.12em] text-navy-900 dark:text-white mb-3">
+                            PROFESSIONALISM
+                        </h3>
+                        <p class="text-sm sm:text-base text-slate-600 dark:text-slate-300 font-light leading-relaxed">
+                            Maintaining high standards in everything we do.
+                        </p>
+                    </div>
+                    <div class="mt-8 w-8 h-[1px] bg-gold-500/50 group-hover:w-full transition-all duration-500"></div>
+                </div>
+
+                <!-- Card 2: Reliability -->
+                <div class="luxury-card reveal reveal-delay-2 group relative p-8 sm:p-9 rounded-sm bg-white dark:bg-navy-900/90 border border-slate-200/80 dark:border-white/10 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-8">
+                            <div class="w-12 h-12 rounded-sm bg-navy-900 dark:bg-navy-800 border border-gold-500/40 flex items-center justify-center text-gold-400 group-hover:bg-gold-500 group-hover:text-navy-950 transition-colors duration-500">
+                                <i class="fa-solid fa-shield-halved text-lg"></i>
+                            </div>
+                            <span class="font-display text-xs tracking-[0.25em] text-slate-400 group-hover:text-gold-400 transition-colors">02</span>
+                        </div>
+                        <h3 class="font-display text-lg font-bold tracking-[0.12em] text-navy-900 dark:text-white mb-3">
+                            RELIABILITY
+                        </h3>
+                        <p class="text-sm sm:text-base text-slate-600 dark:text-slate-300 font-light leading-relaxed">
+                            Delivering dependable solutions.
+                        </p>
+                    </div>
+                    <div class="mt-8 w-8 h-[1px] bg-gold-500/50 group-hover:w-full transition-all duration-500"></div>
+                </div>
+
+                <!-- Card 3: Quality -->
+                <div class="luxury-card reveal reveal-delay-3 group relative p-8 sm:p-9 rounded-sm bg-white dark:bg-navy-900/90 border border-slate-200/80 dark:border-white/10 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-8">
+                            <div class="w-12 h-12 rounded-sm bg-navy-900 dark:bg-navy-800 border border-gold-500/40 flex items-center justify-center text-gold-400 group-hover:bg-gold-500 group-hover:text-navy-950 transition-colors duration-500">
+                                <i class="fa-solid fa-gem text-lg"></i>
+                            </div>
+                            <span class="font-display text-xs tracking-[0.25em] text-slate-400 group-hover:text-gold-400 transition-colors">03</span>
+                        </div>
+                        <h3 class="font-display text-lg font-bold tracking-[0.12em] text-navy-900 dark:text-white mb-3">
+                            QUALITY
+                        </h3>
+                        <p class="text-sm sm:text-base text-slate-600 dark:text-slate-300 font-light leading-relaxed">
+                            Committed to excellent service delivery.
+                        </p>
+                    </div>
+                    <div class="mt-8 w-8 h-[1px] bg-gold-500/50 group-hover:w-full transition-all duration-500"></div>
+                </div>
+
+                <!-- Card 4: Innovation -->
+                <div class="luxury-card reveal reveal-delay-4 group relative p-8 sm:p-9 rounded-sm bg-white dark:bg-navy-900/90 border border-slate-200/80 dark:border-white/10 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-8">
+                            <div class="w-12 h-12 rounded-sm bg-navy-900 dark:bg-navy-800 border border-gold-500/40 flex items-center justify-center text-gold-400 group-hover:bg-gold-500 group-hover:text-navy-950 transition-colors duration-500">
+                                <i class="fa-solid fa-compass-drafting text-lg"></i>
+                            </div>
+                            <span class="font-display text-xs tracking-[0.25em] text-slate-400 group-hover:text-gold-400 transition-colors">04</span>
+                        </div>
+                        <h3 class="font-display text-lg font-bold tracking-[0.12em] text-navy-900 dark:text-white mb-3">
+                            INNOVATION
+                        </h3>
+                        <p class="text-sm sm:text-base text-slate-600 dark:text-slate-300 font-light leading-relaxed">
+                            Finding practical solutions that create value.
+                        </p>
+                    </div>
+                    <div class="mt-8 w-8 h-[1px] bg-gold-500/50 group-hover:w-full transition-all duration-500"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================================================================
+         7. OUR SOLUTIONS SECTION
+    ====================================================================== -->
+    <section id="solutions" class="py-24 sm:py-32 px-6 lg:px-12 bg-white dark:bg-navy-900/50 transition-colors duration-500 border-t border-slate-200/60 dark:border-white/5">
+        <div class="max-w-7xl mx-auto">
+            <!-- Header -->
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-16 sm:mb-20 gap-6 reveal">
+                <div>
+                    <div class="flex items-center gap-3 mb-4">
+                        <span class="w-10 h-[1px] bg-gold-500"></span>
+                        <span class="text-xs font-semibold uppercase tracking-[0.3em] text-gold-600 dark:text-gold-400">
+                            Core Capabilities
+                        </span>
+                    </div>
+                    <h2 class="font-display text-3xl sm:text-4xl lg:text-5xl font-bold text-navy-900 dark:text-white">
+                        Our Solutions
+                    </h2>
+                </div>
+                <p class="max-w-md text-sm sm:text-base text-slate-600 dark:text-slate-300 font-light">
+                    Streamlined, dependable corporate solutions tailored to the operational requirements of public and private sector organisations.
+                </p>
+            </div>
+
+            <!-- Four Solutions Architectural Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <!-- Solution 1: Procurement Solutions -->
+                <div class="luxury-card reveal reveal-delay-1 group p-8 sm:p-10 rounded-sm bg-silver-100/50 dark:bg-navy-900 border border-slate-200 dark:border-white/10">
+                    <div class="flex items-start gap-6">
+                        <div class="w-14 h-14 shrink-0 rounded-sm bg-gradient-to-br from-navy-900 to-navy-800 border border-gold-500/40 flex items-center justify-center text-gold-400 group-hover:scale-105 transition-transform duration-500">
+                            <i class="fa-solid fa-boxes-packing text-xl"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-display text-xl sm:text-2xl font-bold text-navy-900 dark:text-white mb-3 group-hover:text-gold-600 dark:group-hover:text-gold-400 transition-colors">
+                                Procurement Solutions
+                            </h3>
+                            <p class="text-sm sm:text-base text-slate-600 dark:text-slate-300 font-light leading-relaxed mb-6">
+                                Structured, responsive sourcing and procurement execution designed to meet organisational timelines with precision and accountability.
+                            </p>
+                            <a href="#contact" class="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.2em] text-gold-600 dark:text-gold-400 hover:gap-3 transition-all">
+                                <span>Request Consultation</span>
+                                <i class="fa-solid fa-arrow-right text-[10px]"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Solution 2: General Supply Services -->
+                <div class="luxury-card reveal reveal-delay-2 group p-8 sm:p-10 rounded-sm bg-silver-100/50 dark:bg-navy-900 border border-slate-200 dark:border-white/10">
+                    <div class="flex items-start gap-6">
+                        <div class="w-14 h-14 shrink-0 rounded-sm bg-gradient-to-br from-navy-900 to-navy-800 border border-gold-500/40 flex items-center justify-center text-gold-400 group-hover:scale-105 transition-transform duration-500">
+                            <i class="fa-solid fa-truck-fast text-xl"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-display text-xl sm:text-2xl font-bold text-navy-900 dark:text-white mb-3 group-hover:text-gold-600 dark:group-hover:text-gold-400 transition-colors">
+                                General Supply Services
+                            </h3>
+                            <p class="text-sm sm:text-base text-slate-600 dark:text-slate-300 font-light leading-relaxed mb-6">
+                                Dependable supply delivery supporting seamless day-to-day operations for businesses and organisations across South Africa.
+                            </p>
+                            <a href="#contact" class="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.2em] text-gold-600 dark:text-gold-400 hover:gap-3 transition-all">
+                                <span>Request Consultation</span>
+                                <i class="fa-solid fa-arrow-right text-[10px]"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Solution 3: Business Support Solutions -->
+                <div class="luxury-card reveal reveal-delay-3 group p-8 sm:p-10 rounded-sm bg-silver-100/50 dark:bg-navy-900 border border-slate-200 dark:border-white/10">
+                    <div class="flex items-start gap-6">
+                        <div class="w-14 h-14 shrink-0 rounded-sm bg-gradient-to-br from-navy-900 to-navy-800 border border-gold-500/40 flex items-center justify-center text-gold-400 group-hover:scale-105 transition-transform duration-500">
+                            <i class="fa-solid fa-briefcase text-xl"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-display text-xl sm:text-2xl font-bold text-navy-900 dark:text-white mb-3 group-hover:text-gold-600 dark:group-hover:text-gold-400 transition-colors">
+                                Business Support Solutions
+                            </h3>
+                            <p class="text-sm sm:text-base text-slate-600 dark:text-slate-300 font-light leading-relaxed mb-6">
+                                Practical operational and administrative support solutions tailored to strengthen organisational efficiency and continuity.
+                            </p>
+                            <a href="#contact" class="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.2em] text-gold-600 dark:text-gold-400 hover:gap-3 transition-all">
+                                <span>Request Consultation</span>
+                                <i class="fa-solid fa-arrow-right text-[10px]"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Solution 4: Institutional Supply Solutions -->
+                <div class="luxury-card reveal reveal-delay-4 group p-8 sm:p-10 rounded-sm bg-silver-100/50 dark:bg-navy-900 border border-slate-200 dark:border-white/10">
+                    <div class="flex items-start gap-6">
+                        <div class="w-14 h-14 shrink-0 rounded-sm bg-gradient-to-br from-navy-900 to-navy-800 border border-gold-500/40 flex items-center justify-center text-gold-400 group-hover:scale-105 transition-transform duration-500">
+                            <i class="fa-solid fa-landmark text-xl"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-display text-xl sm:text-2xl font-bold text-navy-900 dark:text-white mb-3 group-hover:text-gold-600 dark:group-hover:text-gold-400 transition-colors">
+                                Institutional Supply Solutions
+                            </h3>
+                            <p class="text-sm sm:text-base text-slate-600 dark:text-slate-300 font-light leading-relaxed mb-6">
+                                Dedicated supply partnerships structured to serve government departments and public institutions with integrity and consistency.
+                            </p>
+                            <a href="#contact" class="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.2em] text-gold-600 dark:text-gold-400 hover:gap-3 transition-all">
+                                <span>Request Consultation</span>
+                                <i class="fa-solid fa-arrow-right text-[10px]"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================================================================
+         8. WHY CHOOSE MONTHAPA? — FOUR EXECUTIVE HIGHLIGHTS
+    ====================================================================== -->
+    <section id="why-us" class="py-24 sm:py-32 px-6 lg:px-12 bg-navy-950 text-white relative overflow-hidden">
+        <!-- Subtle Architectural Lines -->
+        <div class="absolute inset-0 bg-[linear-gradient(to_right,rgba(255,255,255,0.02)_1px,transparent_1px),linear-gradient(to_bottom,rgba(255,255,255,0.02)_1px,transparent_1px)] bg-[size:4rem_4rem] pointer-events-none"></div>
+
+        <div class="relative z-10 max-w-7xl mx-auto">
+            <div class="text-center max-w-3xl mx-auto mb-16 sm:mb-20 reveal">
+                <span class="text-xs font-semibold uppercase tracking-[0.35em] text-gold-400 block mb-3">
+                    The Monthapa Advantage
+                </span>
+                <h2 class="font-display text-3xl sm:text-4xl lg:text-5xl font-bold text-white mb-5">
+                    Why Choose Monthapa?
+                </h2>
+                <div class="w-20 h-[2px] bg-gold-500 mx-auto gold-line-animated"></div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-8">
+                <!-- Highlight 1 -->
+                <div class="reveal reveal-delay-1 p-8 rounded-sm bg-navy-900/80 border border-gold-500/25 hover:border-gold-400 transition-all duration-500">
+                    <div class="w-10 h-10 rounded-full bg-gold-500/15 border border-gold-400/40 flex items-center justify-center text-gold-400 mb-6">
+                        <i class="fa-solid fa-calendar-check text-sm"></i>
+                    </div>
+                    <h3 class="font-display text-lg font-bold text-white leading-snug mb-3">
+                        Established South African Company — Since 2016.
+                    </h3>
+                    <p class="text-sm text-slate-400 font-light leading-relaxed">
+                        Proven continuity and deep understanding of local corporate and institutional environments.
+                    </p>
+                </div>
+
+                <!-- Highlight 2 -->
+                <div class="reveal reveal-delay-2 p-8 rounded-sm bg-navy-900/80 border border-gold-500/25 hover:border-gold-400 transition-all duration-500">
+                    <div class="w-10 h-10 rounded-full bg-gold-500/15 border border-gold-400/40 flex items-center justify-center text-gold-400 mb-6">
+                        <i class="fa-solid fa-handshake text-sm"></i>
+                    </div>
+                    <h3 class="font-display text-lg font-bold text-white leading-snug mb-3">
+                        Customer-Focused Approach.
+                    </h3>
+                    <p class="text-sm text-slate-400 font-light leading-relaxed">
+                        Attentive, responsive service aligned closely with each client’s specific priorities.
+                    </p>
+                </div>
+
+                <!-- Highlight 3 -->
+                <div class="reveal reveal-delay-3 p-8 rounded-sm bg-navy-900/80 border border-gold-500/25 hover:border-gold-400 transition-all duration-500">
+                    <div class="w-10 h-10 rounded-full bg-gold-500/15 border border-gold-400/40 flex items-center justify-center text-gold-400 mb-6">
+                        <i class="fa-solid fa-sliders text-sm"></i>
+                    </div>
+                    <h3 class="font-display text-lg font-bold text-white leading-snug mb-3">
+                        Flexible Business Solutions.
+                    </h3>
+                    <p class="text-sm text-slate-400 font-light leading-relaxed">
+                        Adaptable procurement and supply execution tailored to evolving operational demands.
+                    </p>
+                </div>
+
+                <!-- Highlight 4 -->
+                <div class="reveal reveal-delay-4 p-8 rounded-sm bg-navy-900/80 border border-gold-500/25 hover:border-gold-400 transition-all duration-500">
+                    <div class="w-10 h-10 rounded-full bg-gold-500/15 border border-gold-400/40 flex items-center justify-center text-gold-400 mb-6">
+                        <i class="fa-solid fa-link text-sm"></i>
+                    </div>
+                    <h3 class="font-display text-lg font-bold text-white leading-snug mb-3">
+                        Commitment to Long-Term Relationships.
+                    </h3>
+                    <p class="text-sm text-slate-400 font-light leading-relaxed">
+                        Building enduring partnerships founded on integrity, accountability, and consistent delivery.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================================================================
+         8B. SOUTH AFRICAN CLIENT TESTIMONIALS
+    ====================================================================== -->
+    <section id="testimonials" class="py-24 sm:py-32 px-6 lg:px-12 bg-silver-100/70 dark:bg-navy-900/60 transition-colors duration-500 border-t border-slate-200/60 dark:border-white/5">
+        <div class="max-w-7xl mx-auto">
+            <!-- Section Header -->
+            <div class="text-center max-w-3xl mx-auto mb-16 sm:mb-20 reveal">
+                <span class="text-xs font-semibold uppercase tracking-[0.35em] text-gold-600 dark:text-gold-400 block mb-3">
+                    Client Endorsements
+                </span>
+                <h2 class="font-display text-3xl sm:text-4xl lg:text-5xl font-bold text-navy-900 dark:text-white mb-5">
+                    Trusted Across South Africa
+                </h2>
+                <div class="w-20 h-[2px] bg-gold-500 mx-auto gold-line-animated"></div>
+            </div>
+
+            <!-- 3 Executive South African Testimonials -->
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                <!-- Testimonial 1: Gauteng -->
+                <div class="luxury-card reveal reveal-delay-1 p-8 sm:p-10 rounded-sm bg-white dark:bg-navy-900 border border-slate-200/80 dark:border-white/10 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-6">
+                            <i class="fa-solid fa-quote-left text-2xl text-gold-500/70"></i>
+                            <div class="flex items-center gap-1 text-gold-400 text-xs">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                        </div>
+                        <p class="font-serif italic text-xl text-navy-900 dark:text-slate-100 leading-relaxed mb-8">
+                            &ldquo;Monthapa (Pty) Ltd consistently delivers on schedule with remarkable professionalism. Their responsiveness and attention to operational requirements make them a dependable procurement partner in Gauteng.&rdquo;
+                        </p>
+                    </div>
+                    <div class="pt-6 border-t border-slate-200/80 dark:border-white/10">
+                        <p class="font-display text-sm font-bold tracking-wider text-navy-900 dark:text-white">
+                            Sipho Ndlovu
+                        </p>
+                        <p class="text-xs text-gold-600 dark:text-gold-400 uppercase tracking-[0.18em] mt-1">
+                            Operations Manager &bull; Johannesburg, Gauteng
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Testimonial 2: KwaZulu-Natal -->
+                <div class="luxury-card reveal reveal-delay-2 p-8 sm:p-10 rounded-sm bg-white dark:bg-navy-900 border border-slate-200/80 dark:border-white/10 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-6">
+                            <i class="fa-solid fa-quote-left text-2xl text-gold-500/70"></i>
+                            <div class="flex items-center gap-1 text-gold-400 text-xs">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                        </div>
+                        <p class="font-serif italic text-xl text-navy-900 dark:text-slate-100 leading-relaxed mb-8">
+                            &ldquo;Working with Nthabiseng and her team has streamlined our supply chain significantly. Their commitment to quality service and clear communication sets an exemplary corporate standard.&rdquo;
+                        </p>
+                    </div>
+                    <div class="pt-6 border-t border-slate-200/80 dark:border-white/10">
+                        <p class="font-display text-sm font-bold tracking-wider text-navy-900 dark:text-white">
+                            Zanele Khumalo
+                        </p>
+                        <p class="text-xs text-gold-600 dark:text-gold-400 uppercase tracking-[0.18em] mt-1">
+                            Supply Chain Coordinator &bull; Durban, KwaZulu-Natal
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Testimonial 3: Western Cape -->
+                <div class="luxury-card reveal reveal-delay-3 p-8 sm:p-10 rounded-sm bg-white dark:bg-navy-900 border border-slate-200/80 dark:border-white/10 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-6">
+                            <i class="fa-solid fa-quote-left text-2xl text-gold-500/70"></i>
+                            <div class="flex items-center gap-1 text-gold-400 text-xs">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                        </div>
+                        <p class="font-serif italic text-xl text-navy-900 dark:text-slate-100 leading-relaxed mb-8">
+                            &ldquo;Practical, reliable, and genuinely focused on building long-term partnerships. Monthapa (Pty) Ltd understands institutional requirements and executes every mandate with integrity.&rdquo;
+                        </p>
+                    </div>
+                    <div class="pt-6 border-t border-slate-200/80 dark:border-white/10">
+                        <p class="font-display text-sm font-bold tracking-wider text-navy-900 dark:text-white">
+                            Pieter van der Merwe
+                        </p>
+                        <p class="text-xs text-gold-600 dark:text-gold-400 uppercase tracking-[0.18em] mt-1">
+                            Corporate Procurement Lead &bull; Cape Town, Western Cape
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================================================================
+         8C. FREQUENTLY ASKED QUESTIONS (FAQ)
+    ====================================================================== -->
+    <section id="faq" class="py-24 sm:py-32 px-6 lg:px-12 bg-white dark:bg-navy-950 transition-colors duration-500 border-t border-slate-200/60 dark:border-white/5">
+        <div class="max-w-4xl mx-auto">
+            <!-- Section Header -->
+            <div class="text-center mb-16 reveal">
+                <span class="text-xs font-semibold uppercase tracking-[0.35em] text-gold-600 dark:text-gold-400 block mb-3">
+                    Corporate Information
+                </span>
+                <h2 class="font-display text-3xl sm:text-4xl lg:text-5xl font-bold text-navy-900 dark:text-white mb-5">
+                    Frequently Asked Questions
+                </h2>
+                <div class="w-20 h-[2px] bg-gold-500 mx-auto gold-line-animated"></div>
+            </div>
+
+            <!-- Interactive Accordion -->
+            <div class="space-y-4 reveal" id="faq-accordion">
+                <!-- FAQ 1 -->
+                <div class="faq-item rounded-sm border border-slate-200 dark:border-white/10 bg-silver-100/40 dark:bg-navy-900/80 overflow-hidden transition-colors">
+                    <button type="button" class="faq-trigger w-full px-6 sm:px-8 py-6 text-left flex items-center justify-between gap-4 focus:outline-none" aria-expanded="true">
+                        <span class="font-display text-base sm:text-lg font-bold text-navy-900 dark:text-white">
+                            What core solutions does MONTHAPA (PTY) LTD provide?
+                        </span>
+                        <span class="w-8 h-8 rounded-full border border-gold-500/40 flex items-center justify-center text-gold-500 shrink-0 transition-transform duration-300 rotate-45">
+                            <i class="fa-solid fa-plus text-xs"></i>
+                        </span>
+                    </button>
+                    <div class="faq-content px-6 sm:px-8 pb-6 text-sm sm:text-base text-slate-600 dark:text-slate-300 font-light leading-relaxed">
+                        MONTHAPA (PTY) LTD provides four primary corporate pillars: Procurement Solutions, General Supply Services, Business Support Solutions, and Institutional Supply Solutions tailored to operational requirements.
+                    </div>
+                </div>
+
+                <!-- FAQ 2 -->
+                <div class="faq-item rounded-sm border border-slate-200 dark:border-white/10 bg-silver-100/40 dark:bg-navy-900/80 overflow-hidden transition-colors">
+                    <button type="button" class="faq-trigger w-full px-6 sm:px-8 py-6 text-left flex items-center justify-between gap-4 focus:outline-none" aria-expanded="false">
+                        <span class="font-display text-base sm:text-lg font-bold text-navy-900 dark:text-white">
+                            Which sectors and organisations do you serve?
+                        </span>
+                        <span class="w-8 h-8 rounded-full border border-gold-500/40 flex items-center justify-center text-gold-500 shrink-0 transition-transform duration-300">
+                            <i class="fa-solid fa-plus text-xs"></i>
+                        </span>
+                    </button>
+                    <div class="faq-content hidden px-6 sm:px-8 pb-6 text-sm sm:text-base text-slate-600 dark:text-slate-300 font-light leading-relaxed">
+                        We serve government departments, public institutions, private sector businesses, and organisations across South Africa and beyond.
+                    </div>
+                </div>
+
+                <!-- FAQ 3 -->
+                <div class="faq-item rounded-sm border border-slate-200 dark:border-white/10 bg-silver-100/40 dark:bg-navy-900/80 overflow-hidden transition-colors">
+                    <button type="button" class="faq-trigger w-full px-6 sm:px-8 py-6 text-left flex items-center justify-between gap-4 focus:outline-none" aria-expanded="false">
+                        <span class="font-display text-base sm:text-lg font-bold text-navy-900 dark:text-white">
+                            When was MONTHAPA (PTY) LTD established?
+                        </span>
+                        <span class="w-8 h-8 rounded-full border border-gold-500/40 flex items-center justify-center text-gold-500 shrink-0 transition-transform duration-300">
+                            <i class="fa-solid fa-plus text-xs"></i>
+                        </span>
+                    </button>
+                    <div class="faq-content hidden px-6 sm:px-8 pb-6 text-sm sm:text-base text-slate-600 dark:text-slate-300 font-light leading-relaxed">
+                        MONTHAPA (PTY) LTD was established in 2016 in South Africa, built on a foundation of trust, professionalism, reliability, and enduring client relationships.
+                    </div>
+                </div>
+
+                <!-- FAQ 4 -->
+                <div class="faq-item rounded-sm border border-slate-200 dark:border-white/10 bg-silver-100/40 dark:bg-navy-900/80 overflow-hidden transition-colors">
+                    <button type="button" class="faq-trigger w-full px-6 sm:px-8 py-6 text-left flex items-center justify-between gap-4 focus:outline-none" aria-expanded="false">
+                        <span class="font-display text-base sm:text-lg font-bold text-navy-900 dark:text-white">
+                            How can we request a quotation or initiate a supply partnership?
+                        </span>
+                        <span class="w-8 h-8 rounded-full border border-gold-500/40 flex items-center justify-center text-gold-500 shrink-0 transition-transform duration-300">
+                            <i class="fa-solid fa-plus text-xs"></i>
+                        </span>
+                    </button>
+                    <div class="faq-content hidden px-6 sm:px-8 pb-6 text-sm sm:text-base text-slate-600 dark:text-slate-300 font-light leading-relaxed">
+                        You can contact Nthabiseng Motaung directly by telephone at <a href="tel:+27837123911" class="text-gold-600 dark:text-gold-400 font-medium underline">083 712 3911</a>, connect immediately via the WhatsApp button on the bottom-right of your screen, or submit your requirements through our Corporate Enquiry Form below.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================================================================
+         9. EXECUTIVE CONTACT SECTION — CINEMATIC BACKGROUND & DIRECT CHANNELS
+    ====================================================================== -->
+    <section id="contact" class="relative py-24 sm:py-32 px-6 lg:px-12 overflow-hidden bg-navy-950 text-white">
+        <!-- Rotating Background Images for Contact Section -->
+        <div id="contact-slideshow" class="absolute inset-0">
+            <div class="contact-slide active bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=2000&q=80');"></div>
+            <div class="contact-slide bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=2000&q=80');"></div>
+        </div>
+        <div class="absolute inset-0 bg-navy-950/90 backdrop-blur-[2px]"></div>
+
+        <div class="relative z-10 max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">
+            <!-- Left Column: Direct Executive Contact Details -->
+            <div class="lg:col-span-5 reveal">
+                <div class="flex items-center gap-3 mb-5">
+                    <span class="w-10 h-[1px] bg-gold-400"></span>
+                    <span class="text-xs font-semibold uppercase tracking-[0.3em] text-gold-400">
+                        Direct Engagement
+                    </span>
+                </div>
+
+                <h2 class="font-display text-3xl sm:text-4xl lg:text-5xl font-bold text-white leading-tight mb-6">
+                    Connect With <span class="gold-gradient-text">Our Team</span>
+                </h2>
+
+                <p class="text-slate-300 font-light leading-relaxed mb-10">
+                    Engage directly with MONTHAPA (PTY) LTD to discuss procurement, supply or business support requirements for your organisation.
+                </p>
+
+                <!-- Executive Contact Card -->
+                <div class="p-8 rounded-sm bg-navy-900/90 border border-gold-500/35 shadow-2xl mb-8">
+                    <p class="font-display text-sm tracking-[0.25em] text-gold-400 uppercase mb-6">
+                        MONTHAPA (PTY) LTD
+                    </p>
+
+                    <div class="space-y-5">
+                        <div class="flex items-start gap-4">
+                            <div class="w-10 h-10 rounded-sm bg-gold-500/15 border border-gold-500/30 flex items-center justify-center text-gold-400 shrink-0 mt-0.5">
+                                <i class="fa-solid fa-user-tie text-sm"></i>
+                            </div>
+                            <div>
+                                <p class="text-[11px] uppercase tracking-[0.2em] text-slate-400">Contact Person</p>
+                                <p class="text-lg font-semibold text-white">Nthabiseng Motaung</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-4">
+                            <div class="w-10 h-10 rounded-sm bg-gold-500/15 border border-gold-500/30 flex items-center justify-center text-gold-400 shrink-0 mt-0.5">
+                                <i class="fa-solid fa-phone text-sm"></i>
+                            </div>
+                            <div>
+                                <p class="text-[11px] uppercase tracking-[0.2em] text-slate-400">Telephone</p>
+                                <a href="tel:+27837123911" class="text-lg font-semibold text-white hover:text-gold-400 transition-colors">
+                                    083 712 3911
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Direct Action Buttons: Click-to-Call & WhatsApp -->
+                    <div class="mt-8 pt-6 border-t border-white/10 grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+                        <a href="tel:+27837123911" class="px-5 py-3.5 rounded-sm bg-gradient-to-r from-gold-500 to-gold-600 hover:from-gold-400 hover:to-gold-500 text-navy-950 font-bold text-xs uppercase tracking-[0.18em] flex items-center justify-center gap-2.5 transition-all shadow-lg">
+                            <i class="fa-solid fa-phone-volume"></i>
+                            <span>Call Now</span>
+                        </a>
+                        <a href="https://wa.me/27837123911?text=Hello%20Monthapa%20(Pty)%20Ltd,%20I%20would%20like%20to%20enquire%20about%20your%20solutions." target="_blank" rel="noopener noreferrer" class="px-5 py-3.5 rounded-sm bg-[#128C7E]/20 hover:bg-[#128C7E]/35 border border-[#25D366]/50 text-white font-semibold text-xs uppercase tracking-[0.18em] flex items-center justify-center gap-2.5 transition-all">
+                            <i class="fa-brands fa-whatsapp text-base text-[#25D366]"></i>
+                            <span>WhatsApp</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Column: Professional Corporate Enquiry Form -->
+            <div class="lg:col-span-7 reveal reveal-delay-2">
+                <div class="p-8 sm:p-10 lg:p-12 rounded-sm bg-white dark:bg-navy-900 text-navy-900 dark:text-white border border-slate-200 dark:border-gold-500/30 shadow-2xl">
+                    <h3 class="font-display text-2xl font-bold mb-2">
+                        Corporate Enquiry Form
+                    </h3>
+                    <p class="text-sm text-slate-500 dark:text-slate-400 font-light mb-8">
+                        Complete the form below and our team will respond promptly.
+                    </p>
+
+                    <form id="enquiry-form" class="space-y-6" novalidate>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                            <div>
+                                <label for="name" class="block text-xs uppercase tracking-[0.18em] font-semibold text-slate-600 dark:text-slate-300 mb-2">
+                                    Full Name <span class="text-gold-500">*</span>
+                                </label>
+                                <input type="text" id="name" name="name" required placeholder="e.g. Thabo Mokoena"
+                                    class="w-full px-4 py-3.5 rounded-sm bg-silver-100/70 dark:bg-navy-950 border border-slate-300 dark:border-white/15 focus:border-gold-500 dark:focus:border-gold-400 focus:outline-none text-sm transition-colors">
+                            </div>
+                            <div>
+                                <label for="company" class="block text-xs uppercase tracking-[0.18em] font-semibold text-slate-600 dark:text-slate-300 mb-2">
+                                    Company / Organisation
+                                </label>
+                                <input type="text" id="company" name="company" placeholder="Organisation Name"
+                                    class="w-full px-4 py-3.5 rounded-sm bg-silver-100/70 dark:bg-navy-950 border border-slate-300 dark:border-white/15 focus:border-gold-500 dark:focus:border-gold-400 focus:outline-none text-sm transition-colors">
+                            </div>
+                        </div>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                            <div>
+                                <label for="email" class="block text-xs uppercase tracking-[0.18em] font-semibold text-slate-600 dark:text-slate-300 mb-2">
+                                    Email Address <span class="text-gold-500">*</span>
+                                </label>
+                                <input type="email" id="email" name="email" required placeholder="name@organisation.co.za"
+                                    class="w-full px-4 py-3.5 rounded-sm bg-silver-100/70 dark:bg-navy-950 border border-slate-300 dark:border-white/15 focus:border-gold-500 dark:focus:border-gold-400 focus:outline-none text-sm transition-colors">
+                            </div>
+                            <div>
+                                <label for="telephone" class="block text-xs uppercase tracking-[0.18em] font-semibold text-slate-600 dark:text-slate-300 mb-2">
+                                    Telephone Number <span class="text-gold-500">*</span>
+                                </label>
+                                <input type="tel" id="telephone" name="telephone" required placeholder="083 000 0000"
+                                    class="w-full px-4 py-3.5 rounded-sm bg-silver-100/70 dark:bg-navy-950 border border-slate-300 dark:border-white/15 focus:border-gold-500 dark:focus:border-gold-400 focus:outline-none text-sm transition-colors">
+                            </div>
+                        </div>
+
+                        <div>
+                            <label for="message" class="block text-xs uppercase tracking-[0.18em] font-semibold text-slate-600 dark:text-slate-300 mb-2">
+                                Enquiry Message <span class="text-gold-500">*</span>
+                            </label>
+                            <textarea id="message" name="message" rows="4" required placeholder="Outline your procurement, supply or business support requirements..."
+                                class="w-full px-4 py-3.5 rounded-sm bg-silver-100/70 dark:bg-navy-950 border border-slate-300 dark:border-white/15 focus:border-gold-500 dark:focus:border-gold-400 focus:outline-none text-sm transition-colors resize-none"></textarea>
+                        </div>
+
+                        <!-- Custom Status Message Box (Replaces alert()) -->
+                        <div id="form-feedback" class="hidden p-4 rounded-sm text-sm border"></div>
+
+                        <button type="submit" class="w-full py-4 px-8 rounded-sm bg-navy-900 dark:bg-gradient-to-r dark:from-gold-500 dark:to-gold-600 hover:bg-navy-800 dark:hover:brightness-110 text-white dark:text-navy-950 font-bold text-xs sm:text-sm uppercase tracking-[0.24em] transition-all duration-300 shadow-xl flex items-center justify-center gap-3">
+                            <span>Submit Corporate Enquiry</span>
+                            <i class="fa-solid fa-paper-plane text-xs"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================================================================
+         10. LUXURY CORPORATE FOOTER
+    ====================================================================== -->
+    <footer class="bg-navy-950 text-slate-300 border-t border-gold-500/25 pt-16 pb-10 px-6 lg:px-12">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-12 pb-14 border-b border-white/10">
+                <!-- Brand Block -->
+                <div class="md:col-span-5">
+                    <div class="flex items-center gap-3.5 mb-5">
+                        <div class="w-10 h-10 rounded-sm border border-gold-500/50 bg-navy-900 flex items-center justify-center">
+                            <span class="font-display text-lg font-bold gold-gradient-text">M</span>
+                        </div>
+                        <div>
+                            <span class="font-display text-lg font-bold tracking-[0.22em] text-white block">
+                                MONTHAPA (PTY) LTD
+                            </span>
+                            <span class="text-[10px] tracking-[0.3em] text-gold-400 uppercase">
+                                Established 2016
+                            </span>
+                        </div>
+                    </div>
+                    <p class="text-sm text-gold-300/90 font-medium tracking-wider mb-4">
+                        Procurement | Supply | Business Solutions
+                    </p>
+                    <p class="text-sm text-slate-400 font-light max-w-sm leading-relaxed">
+                        Delivering reliable procurement, supply and business support solutions across South Africa and beyond.
+                    </p>
+                </div>
+
+                <!-- Navigation Links -->
+                <div class="md:col-span-3">
+                    <h4 class="font-display text-xs font-bold uppercase tracking-[0.25em] text-white mb-5">
+                        Navigation
+                    </h4>
+                    <ul class="space-y-3 text-sm font-light">
+                        <li><a href="#home" class="hover:text-gold-400 transition-colors">Home</a></li>
+                        <li><a href="#about" class="hover:text-gold-400 transition-colors">About Us</a></li>
+                        <li><a href="#vision" class="hover:text-gold-400 transition-colors">Our Vision</a></li>
+                        <li><a href="#values" class="hover:text-gold-400 transition-colors">Core Values</a></li>
+                        <li><a href="#solutions" class="hover:text-gold-400 transition-colors">Our Solutions</a></li>
+                        <li><a href="#testimonials" class="hover:text-gold-400 transition-colors">Testimonials</a></li>
+                        <li><a href="#faq" class="hover:text-gold-400 transition-colors">FAQ</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact Details -->
+                <div class="md:col-span-4">
+                    <h4 class="font-display text-xs font-bold uppercase tracking-[0.25em] text-white mb-5">
+                        Contact Information
+                    </h4>
+                    <ul class="space-y-3.5 text-sm font-light">
+                        <li class="flex items-center gap-3">
+                            <i class="fa-solid fa-building text-gold-400 w-4"></i>
+                            <span class="text-white font-medium">MONTHAPA (PTY) LTD</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="fa-solid fa-user text-gold-400 w-4"></i>
+                            <span>Contact Person: <strong class="text-white font-medium">Nthabiseng Motaung</strong></span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="fa-solid fa-phone text-gold-400 w-4"></i>
+                            <a href="tel:+27837123911" class="hover:text-gold-400 transition-colors">083 712 3911</a>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="fa-brands fa-whatsapp text-[#25D366] w-4"></i>
+                            <a href="https://wa.me/27837123911" target="_blank" rel="noopener noreferrer" class="hover:text-gold-400 transition-colors">WhatsApp Direct Line</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Copyright Row -->
+            <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
+                <p>
+                    &copy; <span id="current-year"></span> MONTHAPA (PTY) LTD. All Rights Reserved. Established 2016.
+                </p>
+                <p class="tracking-[0.2em] uppercase text-[10px] text-gold-500/80">
+                    South Africa
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- =====================================================================
+         FLOATING WHATSAPP QUICK-CONTACT BUTTON (BOTTOM RIGHT)
+    ====================================================================== -->
+    <a href="https://wa.me/27837123911?text=Hello%20Monthapa%20(Pty)%20Ltd,%20I%20would%20like%20to%20enquire%20about%20your%20solutions."
+       target="_blank"
+       rel="noopener noreferrer"
+       aria-label="Chat with MONTHAPA (PTY) LTD on WhatsApp"
+       class="fixed bottom-6 right-6 z-40 group flex items-center gap-3 p-3.5 sm:px-5 sm:py-3.5 rounded-full bg-[#25D366] hover:bg-[#20bd5a] text-navy-950 font-bold shadow-2xl shadow-black/40 border border-white/25 transition-all duration-300 hover:scale-105">
+        <i class="fa-brands fa-whatsapp text-2xl text-navy-950"></i>
+        <span class="hidden sm:inline text-xs uppercase tracking-[0.16em]">WhatsApp Us</span>
+    </a>
+
+    <!-- =====================================================================
+         JAVASCRIPT — CINEMATIC ENGINE, DAY/NIGHT THEME, SCROLL REVEALS & FORM
+    ====================================================================== -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // 1. Set Current Year
+            document.getElementById('current-year').textContent = new Date().getFullYear();
+
+            // 2. Prestige Preloader Dismissal
+            const preloader = document.getElementById('preloader');
+            setTimeout(() => {
+                preloader.classList.add('loaded');
+            }, 1450);
+
+            // 3. Day / Night Mode Toggle (Defaults to Luxury Night Mode, toggles smoothly to Crisp Day White)
+            const htmlEl = document.documentElement;
+            const themeToggle = document.getElementById('theme-toggle');
+            const themeLabel = document.getElementById('theme-label');
+            const sunIcon = document.getElementById('theme-icon-sun');
+            const moonIcon = document.getElementById('theme-icon-moon');
+
+            // Navbar Glassmorphism elements (declared before applyTheme calls updateNavbarScroll)
+            const navbar = document.getElementById('navbar');
+            const navBrandTitle = document.getElementById('nav-brand-title');
+            const navLinks = document.querySelectorAll('.nav-link');
+
+            // Default to Night Mode for immediate $10M luxury contrast, or respect saved preference
+            const savedTheme = localStorage.getItem('monthapa-theme') || 'dark';
+            applyTheme(savedTheme);
+
+            function applyTheme(theme) {
+                if (theme === 'dark') {
+                    htmlEl.classList.add('dark');
+                    themeLabel.textContent = 'Night';
+                    sunIcon.classList.add('hidden');
+                    moonIcon.classList.remove('hidden');
+                } else {
+                    htmlEl.classList.remove('dark');
+                    themeLabel.textContent = 'Day';
+                    moonIcon.classList.add('hidden');
+                    sunIcon.classList.remove('hidden');
+                }
+                localStorage.setItem('monthapa-theme', theme);
+                updateNavbarScroll();
+            }
+
+            themeToggle.addEventListener('click', () => {
+                const isDark = htmlEl.classList.contains('dark');
+                applyTheme(isDark ? 'light' : 'dark');
+            });
+
+            // 4. Navbar Glassmorphism on Scroll
+            function updateNavbarScroll() {
+                const isDark = htmlEl.classList.contains('dark');
+                if (window.scrollY > 60) {
+                    navbar.classList.add('py-3.5', 'shadow-xl', 'backdrop-blur-xl', 'border-b');
+                    navbar.classList.remove('py-5');
+                    if (isDark) {
+                        navbar.classList.add('bg-navy-950/90', 'border-gold-500/20');
+                        navbar.classList.remove('bg-white/95', 'border-slate-200');
+                        navBrandTitle.classList.add('text-white');
+                        navBrandTitle.classList.remove('text-navy-900');
+                        navLinks.forEach(l => {
+                            l.classList.add('text-white/90');
+                            l.classList.remove('text-navy-900');
+                        });
+                    } else {
+                        navbar.classList.add('bg-white/95', 'border-slate-200');
+                        navbar.classList.remove('bg-navy-950/90', 'border-gold-500/20');
+                        navBrandTitle.classList.add('text-navy-900');
+                        navBrandTitle.classList.remove('text-white');
+                        navLinks.forEach(l => {
+                            l.classList.add('text-navy-900');
+                            l.classList.remove('text-white/90');
+                        });
+                    }
+                } else {
+                    navbar.classList.remove('py-3.5', 'shadow-xl', 'backdrop-blur-xl', 'border-b', 'bg-navy-950/90', 'border-gold-500/20', 'bg-white/95', 'border-slate-200');
+                    navbar.classList.add('py-5');
+                    navBrandTitle.classList.add('text-white');
+                    navBrandTitle.classList.remove('text-navy-900');
+                    navLinks.forEach(l => {
+                        l.classList.add('text-white/90');
+                        l.classList.remove('text-navy-900');
+                    });
+                }
+            }
+            window.addEventListener('scroll', updateNavbarScroll, { passive: true });
+            updateNavbarScroll();
+
+            // 5. Mobile Menu Drawer Controls
+            const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+            const mobileMenuClose = document.getElementById('mobile-menu-close');
+            const mobileMenu = document.getElementById('mobile-menu');
+            const mobileNavLinks = document.querySelectorAll('.mobile-nav-link');
+
+            function openMobileMenu() {
+                mobileMenu.classList.remove('opacity-0', 'pointer-events-none', 'translate-x-full');
+                document.body.style.overflow = 'hidden';
+            }
+
+            function closeMobileMenu() {
+                mobileMenu.classList.add('opacity-0', 'pointer-events-none', 'translate-x-full');
+                document.body.style.overflow = '';
+            }
+
+            mobileMenuBtn.addEventListener('click', openMobileMenu);
+            mobileMenuClose.addEventListener('click', closeMobileMenu);
+            mobileNavLinks.forEach(link => link.addEventListener('click', closeMobileMenu));
+
+            // 6. Cinematic Hero Background Slideshow
+            const slides = document.querySelectorAll('.hero-slide');
+            const dots = document.querySelectorAll('.slide-dot');
+            let currentSlide = 0;
+            let slideInterval;
+
+            function goToSlide(index) {
+                slides[currentSlide].classList.remove('active');
+                dots[currentSlide].classList.remove('w-8', 'bg-gold-400');
+                dots[currentSlide].classList.add('w-3', 'bg-white/30');
+
+                currentSlide = (index + slides.length) % slides.length;
+
+                slides[currentSlide].classList.add('active');
+                dots[currentSlide].classList.remove('w-3', 'bg-white/30');
+                dots[currentSlide].classList.add('w-8', 'bg-gold-400');
+            }
+
+            function startSlideshow() {
+                slideInterval = setInterval(() => {
+                    goToSlide(currentSlide + 1);
+                }, 6500);
+            }
+
+            dots.forEach(dot => {
+                dot.addEventListener('click', () => {
+                    clearInterval(slideInterval);
+                    goToSlide(parseInt(dot.dataset.slide, 10));
+                    startSlideshow();
+                });
+            });
+
+            startSlideshow();
+
+            // 7. Contact Section Subtle Background Slideshow
+            const contactSlides = document.querySelectorAll('.contact-slide');
+            let currentContactSlide = 0;
+            setInterval(() => {
+                contactSlides[currentContactSlide].classList.remove('active');
+                currentContactSlide = (currentContactSlide + 1) % contactSlides.length;
+                contactSlides[currentContactSlide].classList.add('active');
+            }, 8000);
+
+            // 8. Intersection Observer for Smooth Entrance Animations & Year Counter
+            const revealElements = document.querySelectorAll('.reveal');
+            let yearAnimated = false;
+
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+
+                        // Animate "2016" milestone when About section enters view
+                        if (entry.target.contains(document.getElementById('stat-year')) && !yearAnimated) {
+                            yearAnimated = true;
+                            animateYearCounter(document.getElementById('stat-year'), 2000, 2016, 1200);
+                        }
+                    }
+                });
+            }, { threshold: 0.15 });
+
+            revealElements.forEach(el => observer.observe(el));
+
+            function animateYearCounter(element, start, end, duration) {
+                if (!element) return;
+                let startTimestamp = null;
+                const step = (timestamp) => {
+                    if (!startTimestamp) startTimestamp = timestamp;
+                    const progress = Math.min((timestamp - startTimestamp) / duration, 1);
+                    element.textContent = Math.floor(progress * (end - start) + start);
+                    if (progress < 1) {
+                        window.requestAnimationFrame(step);
+                    } else {
+                        element.textContent = end;
+                    }
+                };
+                window.requestAnimationFrame(step);
+            }
+
+            // 9. FAQ Accordion Interaction
+            const faqTriggers = document.querySelectorAll('.faq-trigger');
+            faqTriggers.forEach(trigger => {
+                trigger.addEventListener('click', () => {
+                    const isExpanded = trigger.getAttribute('aria-expanded') === 'true';
+                    const content = trigger.nextElementSibling;
+                    const iconWrapper = trigger.querySelector('span:last-child');
+
+                    // Close all items first for clean executive presentation
+                    faqTriggers.forEach(otherTrigger => {
+                        otherTrigger.setAttribute('aria-expanded', 'false');
+                        otherTrigger.nextElementSibling.classList.add('hidden');
+                        otherTrigger.querySelector('span:last-child').classList.remove('rotate-45');
+                    });
+
+                    // Toggle clicked item if it wasn't already open
+                    if (!isExpanded) {
+                        trigger.setAttribute('aria-expanded', 'true');
+                        content.classList.remove('hidden');
+                        iconWrapper.classList.add('rotate-45');
+                    }
+                });
+            });
+
+            // 10. Executive Enquiry Form Handler (Clean Validation & WhatsApp/Email Bridge)
+            const enquiryForm = document.getElementById('enquiry-form');
+            const formFeedback = document.getElementById('form-feedback');
+
+            enquiryForm.addEventListener('submit', (e) => {
+                e.preventDefault();
+
+                const name = document.getElementById('name').value.trim();
+                const company = document.getElementById('company').value.trim();
+                const email = document.getElementById('email').value.trim();
+                const telephone = document.getElementById('telephone').value.trim();
+                const message = document.getElementById('message').value.trim();
+
+                if (!name || !email || !telephone || !message) {
+                    showFeedback('Please complete all required fields marked with *.', 'error');
+                    return;
+                }
+
+                const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+                if (!emailRegex.test(email)) {
+                    showFeedback('Please enter a valid corporate or personal email address.', 'error');
+                    return;
+                }
+
+                // Construct formatted executive enquiry summary
+                const formattedMessage =
+                    `Good day Nthabiseng Motaung,%0A%0A` +
+                    `*Corporate Enquiry — MONTHAPA (PTY) LTD*%0A` +
+                    `*Name:* ${encodeURIComponent(name)}%0A` +
+                    (company ? `*Organisation:* ${encodeURIComponent(company)}%0A` : '') +
+                    `*Email:* ${encodeURIComponent(email)}%0A` +
+                    `*Telephone:* ${encodeURIComponent(telephone)}%0A%0A` +
+                    `*Enquiry:*%0A${encodeURIComponent(message)}`;
+
+                showFeedback(
+                    `Thank you, ${name}. Your enquiry has been prepared for MONTHAPA (PTY) LTD. You may also send it directly via WhatsApp using the link below.`,
+                    'success',
+                    `https://wa.me/27837123911?text=${formattedMessage}`
+                );
+
+                enquiryForm.reset();
+            });
+
+            function showFeedback(text, type, whatsappUrl = null) {
+                formFeedback.classList.remove('hidden', 'bg-red-500/10', 'border-red-500/40', 'text-red-500', 'bg-emerald-500/10', 'border-emerald-500/40', 'text-emerald-600', 'dark:text-emerald-300');
+
+                if (type === 'error') {
+                    formFeedback.classList.add('bg-red-500/10', 'border-red-500/40', 'text-red-500');
+                    formFeedback.innerHTML = `<div class="flex items-center gap-2.5"><i class="fa-solid fa-circle-exclamation"></i><span>${text}</span></div>`;
+                } else {
+                    formFeedback.classList.add('bg-emerald-500/10', 'border-emerald-500/40', 'text-emerald-700', 'dark:text-emerald-300');
+                    let extraAction = '';
+                    if (whatsappUrl) {
+                        extraAction = `<div class="mt-3"><a href="${whatsappUrl}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 py-2 rounded-sm bg-[#25D366] text-navy-950 font-bold text-xs uppercase tracking-wider hover:brightness-105 transition"><i class="fa-brands fa-whatsapp text-sm"></i><span>Send Immediately via WhatsApp</span></a></div>`;
+                    }
+                    formFeedback.innerHTML = `<div class="flex items-start gap-2.5"><i class="fa-solid fa-circle-check mt-1 text-emerald-500"></i><div><p>${text}</p>${extraAction}</div></div>`;
+                }
+            }
+        });
+    </script>
+</body>
+</html>
